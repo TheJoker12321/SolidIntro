@@ -1,0 +1,3 @@
+class BirdUnit:
+    pass
+
